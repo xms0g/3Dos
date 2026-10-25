@@ -13,12 +13,6 @@ double vec3_inv_len(const vec3* v) {
     return inv_sqrt(v->x * v->x + v->y * v->y + v->z * v->z);
 }
 
-void vec3_s_add(vec3* v, const double scalar) {
-    v->x += scalar;
-    v->y += scalar;
-    v->z += scalar;
-}
-
 void vec3_zero(vec3* v) {
     v->x = 0.0;
     v->y = 0.0;
@@ -77,6 +71,12 @@ void vec3_add(vec3* out, const vec3* v0, const vec3* v1) {
     out->x = v0->x + v1->x;
     out->y = v0->y + v1->y;
     out->z = v0->z + v1->z;
+}
+
+void vec3_sadd(vec3* v, const double scalar) {
+    v->x += scalar;
+    v->y += scalar;
+    v->z += scalar;
 }
 
 void vec3_sub(vec3* out, const vec3* v0, const vec3* v1) {

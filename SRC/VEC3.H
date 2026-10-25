@@ -16,8 +16,6 @@ void vec3_normalize(vec3* v);
 
 double vec3_inv_len(const vec3* v);
 
-void vec3_s_add(vec3* v, const double scalar);
-
 void vec3_zero(vec3* v);
 
 void vec3_normal(vec3* out, const vec3* v0, const vec3* v1, const vec3* v2);
@@ -33,6 +31,8 @@ void vec3_rot_y(vec3* out, const vec3* v, const double angle);
 void vec3_rot_z(vec3* out, const vec3* v, const double angle);
 
 void vec3_add(vec3* out, const vec3* v0, const vec3* v1);
+
+void vec3_sadd(vec3* v, const double scalar);
 
 void vec3_sub(vec3* out, const vec3* v0, const vec3* v1);
 
