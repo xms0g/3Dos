@@ -10,6 +10,7 @@ Built with Borland Turbo C++ 3.0 (DOS), Turbo Assembler 4.1 and Turbo Link 5.0.
 - Backface culling
 - Ordered dithering with 4x4 bayer matrix
 - Double buffering
+- Depth sorting using the painter's algorithm
 - Assembly-optimized framebuffer transfer - x86 REP MOVSW with far pointers for copying pixels to VGA memory
 - Low-level keyboard input — custom interrupt handler with key press and release detection
 ## Controls
