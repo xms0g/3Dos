@@ -22,10 +22,8 @@ Built with Borland Turbo C++ 3.0 (DOS), Turbo Assembler 4.1 and Turbo Link 5.0.
 |`1/2/3/4`| Cube/Ico/Tree/F22|
 
 ## Screenshots
-<img src="IMG/cube.gif" alt="image" width="700" height="auto">
-<img src="IMG/ico.gif" alt="image" width="700" height="auto">
-<img src="IMG/tree.gif" alt="image" width="700" height="auto">
-<img src="IMG/f22.gif" alt="image" width="700" height="auto">
+<img src="IMG/cube.gif" alt="image" width="450" height="auto"><img src="IMG/ico.gif" alt="image" width="450" height="auto">
+<img src="IMG/tree.gif" alt="image" width="450" height="auto"><img src="IMG/f22.gif" alt="image" width="450" height="auto">
 
 ## License
 This project is licensed under the BSD 3-Clause License. See the LICENSE file for details.
